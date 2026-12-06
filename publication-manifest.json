@@ -1,0 +1,117 @@
+{
+  "scope": "Approved fictional demo runtime files only",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "README.md",
+      "sha256": "4633634513f9cb91e5179573c3d76753c9343c96cbf0e09427a76fc2e5a9795e"
+    },
+    {
+      "path": "dia/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "dia/NOTICE",
+      "sha256": "bcabc3452f7bd05b1974a77e334eb502e5aecd3d9ed990db33ccc377aaea24a0"
+    },
+    {
+      "path": "dia/THIRD_PARTY_NOTICES.txt",
+      "sha256": "53e6a9b98c23248b8cbd4a872084d4d223b2eb79045f216ad7beeb858ca42e35"
+    },
+    {
+      "path": "dia/assets/client-D-z7qone.js",
+      "sha256": "a794916f0ad099ca424662677dbb2c4727294da3c0da070a98a85bfd9d425b21"
+    },
+    {
+      "path": "dia/assets/index-DlAfdeb3.js",
+      "sha256": "c1edffcbfd308dc74abbe54d9a98ca776681559131f9171012c1b3229d57f6d3"
+    },
+    {
+      "path": "dia/assets/project-DNro7RQp.js",
+      "sha256": "b796e7d1887b4445aba3e90ef8aba919693bc98b2f77d5a946bc84ac3059b9e2"
+    },
+    {
+      "path": "dia/index.html",
+      "sha256": "e34b8071cc377cd17e545eed7011279923e9f9def666c33f238da53db9781012"
+    },
+    {
+      "path": "index.html",
+      "sha256": "7dda62403f220522d832ef261edf40b26196d0c48d7d08490cb50ee00c987849"
+    },
+    {
+      "path": "jarvis/index.html",
+      "sha256": "ea0a5a64cb716c8b06900827bf9b2cf3ce158d5561302cd57455da3db12cadb3"
+    },
+    {
+      "path": "jarvis/mascot.png",
+      "sha256": "63d3967825b80ddc30a022215974c1073ee6c7ee00d2813e4c1f33a4ab446cd1"
+    },
+    {
+      "path": "jarvis/src/app.js",
+      "sha256": "53ca6c3db42b1a83bf2f5c28cf85af7d2337758f726c5ee302e7d6bf59752a66"
+    },
+    {
+      "path": "jarvis/src/model.js",
+      "sha256": "62091b9cd4f752c8932b91c6d1952132dd654a132a4f7bb491283c044c837424"
+    },
+    {
+      "path": "jarvis/style.css",
+      "sha256": "9b86ab7d8cdf87bb188aa455bf372244b442b710615ff1d481737287d06f3798"
+    },
+    {
+      "path": "keene-lineage-lab/index.html",
+      "sha256": "17e1790f8594c79072937aa2410feb3e5bb8490dbb1360cc566e875a88bebbc9"
+    },
+    {
+      "path": "keene-lineage-lab/src/app.js",
+      "sha256": "fc38a40805946f87bcf5d79a270510001d1afd05df8d1defbc73af3664bf30d7"
+    },
+    {
+      "path": "keene-lineage-lab/src/model.js",
+      "sha256": "654940258ce1e78ac3d996d9f01f52d257f5e01014919fb9f265b581e9ce31d3"
+    },
+    {
+      "path": "keene-lineage-lab/style.css",
+      "sha256": "5ca1e8cd8c50edf2cf9a0d49192ccdeab2ca003b6bc6a49c7d03e3bbd560171d"
+    },
+    {
+      "path": "marketing-budget-planner/index.html",
+      "sha256": "9eae282d7a5cb2803af50d9de6d516630be03e66484288ef8f38f3c914ebd510"
+    },
+    {
+      "path": "marketing-budget-planner/src/app.js",
+      "sha256": "1c103ead8e314cf6331cfff1ed650d1b2391648cf18245a8032d1467547c714a"
+    },
+    {
+      "path": "marketing-budget-planner/src/model.js",
+      "sha256": "101bd6795d35865e2402abb58884a4853bbd1e31b6376356c3643d68349c6b75"
+    },
+    {
+      "path": "marketing-budget-planner/style.css",
+      "sha256": "ca27ea589cc15e0203e423cca7fd402b9590d99e90e535b492b13ca3c4459f6f"
+    },
+    {
+      "path": "portfolio.css",
+      "sha256": "a318eb8d09e3db7f21de151e8609a0f2d5372d96e65cb158456906da2ff87bc9"
+    },
+    {
+      "path": "wine-cellariq/index.html",
+      "sha256": "a1d0d64a8a2ed8ca8a05a33fe91a70bef5d43a57f4cd0227a8d54eec540e1c64"
+    },
+    {
+      "path": "wine-cellariq/src/app.js",
+      "sha256": "bd222127b776ad3b040e8c441e9622940705570f7903482678e300d266f21425"
+    },
+    {
+      "path": "wine-cellariq/src/model.js",
+      "sha256": "65c040729886d6d9b840695d43ce0b140fc2a30e3950e44d804bfd21971cfa82"
+    },
+    {
+      "path": "wine-cellariq/style.css",
+      "sha256": "01e13966a7ae8a0978164161efce671e4f0aeb53d4764dbd3f276b162d667893"
+    }
+  ]
+}
