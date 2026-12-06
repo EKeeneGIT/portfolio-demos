@@ -1,6 +1,8 @@
 # Portfolio demos — Elan Keene
 
-Five independent interactive demonstrations, hosted together on GitHub Pages.
+Five independent interactive demonstrations prepared for hosting together on GitHub Pages.
+
+**Publishing setup:** the files are uploaded, but GitHub Pages still needs to be enabled by the repository owner. Open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/ (root)**, then save. GitHub will show the live site URL after deployment. The links below become available once that deployment completes.
 
 | Demo | Live site |
 | --- | --- |
