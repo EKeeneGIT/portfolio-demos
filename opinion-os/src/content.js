@@ -136,3 +136,27 @@ export const objections = {
     suggestions: [{ issue: 'Scale is implied, not stated', original: 'Customers with newer equipment overpay, and the shop absorbs the emergency calls on the old ones.', replacement: 'Customers with newer equipment overpay, and the shop absorbs the emergency calls on the old ones. [Add: how common flat-fee plans are across the shops you work with.]', why: 'Points to the evidence that would make this an industry argument, with a placeholder instead of an invented figure.', softens: false }],
   },
 };
+
+export const otherTopics = [
+  { title: 'Technicians are your renewal team', stage: 'Published', detail: 'LinkedIn post · published 3 weeks ago' },
+  { title: 'Stop discounting the first service call', stage: 'Interview', detail: 'Research done · interview not started' },
+];
+
+export const published = {
+  title: 'Technicians are your renewal team',
+  format: 'LinkedIn post',
+  channel: 'LinkedIn',
+  date: '3 weeks ago',
+  ideas: [
+    { title: 'What technicians should say at renewal', why: 'The most-commented question on the post was how to start the conversation. Builds on the belief that technicians close renewals.' },
+    { title: 'The renewal call log every shop should keep', why: 'Two readers asked how to track renewals by technician. Practical follow-up grounded in the same data.' },
+    { title: 'Why the office should not own renewals', why: 'A contrarian angle on the same belief, aimed at shops that run renewals from the front desk.' },
+  ],
+};
+
+export const providers = [
+  { name: 'Anthropic', use: 'Research, interviews, reviews and reader objections' },
+  { name: 'OpenAI', use: 'Optional writer model' },
+  { name: 'Buffer', use: 'Scheduling posts to social channels' },
+  { name: 'LinkedIn', use: 'Direct publishing' },
+];

@@ -95,23 +95,27 @@
     },
     {
       "path": "opinion-os/index.html",
-      "sha256": "6c73d34f8ef9f25cd5ed1dbc6f0a689ad6cfb517492106d4739fc43c007188b2"
+      "sha256": "b130d360f83ea33bd8c97b539dd4266d36acceda0444ac49d4d1412e5c47f008"
     },
     {
       "path": "opinion-os/src/app.js",
-      "sha256": "fd3652b371f847ac01d92f4196942e9dce51861aa2f1469ad9ff39a850ed14b5"
+      "sha256": "43d7d0851fe8eab35270c92e04f6bd2dda45c9aa769d81fd8111a6beafbdfdda"
     },
     {
       "path": "opinion-os/src/content.js",
-      "sha256": "2d65d9fcdc959c65d4ef281121f4fb8e54275286277b73b254e2b73d43fcb4cf"
+      "sha256": "6a757d101e0db9e4fcf62a3b23ede16bffa624bff9e951b5d5d9892e6101f77b"
     },
     {
       "path": "opinion-os/src/model.js",
-      "sha256": "0e4ba55881aba112f3033bc08093f6d5deb357310d102d01dfef536e711e8fdc"
+      "sha256": "4cd8bab293d4387a7b7e5e837a36b5ce712fb5f11d1c36d0f7814651cd2a0ece"
+    },
+    {
+      "path": "opinion-os/src/pages.js",
+      "sha256": "6346f6b158c4658e80516d5a0eaa6cf6becd31e76a6a7c98d1bfbea3d408c86f"
     },
     {
       "path": "opinion-os/style.css",
-      "sha256": "75af36031a0e35e606b81e01581843a53d88572b95ea591c5617e6ddc5603e3e"
+      "sha256": "32f10cafca94da2f764ffcd13189a591ddcbe4a396f2a76bd0b3b8f27f77f7fe"
     },
     {
       "path": "portfolio.css",

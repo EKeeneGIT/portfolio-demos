@@ -53,7 +53,16 @@ export function makeDraft(key, piece, version, format = 'linkedin') {
 
 export function initial() {
   nextId = 1;
-  return { argumentApproved: false, drafts: [], selected: null, tab: 'argument', tool: 'review', reviewLog: [], objections: null, chosen: ['skeptic', 'peer'], handled: {} };
+  const at = new Date().toISOString();
+  return {
+    argumentApproved: false, drafts: [], selected: null, tab: 'argument', tool: 'review', reviewLog: [], objections: null, chosen: ['skeptic', 'peer'], handled: {},
+    queue: [], results: { impressions: '', reactions: '', comments: '', leads: '' }, resultsSaved: false, ideas: false, busy: '',
+    customPersonas: [], asset: { type: 'cover', draft: null, svg: null }, memoryQuery: '',
+    events: [
+      { agent: 'Researcher', text: 'Gathered 3 sources for "Price maintenance plans by risk".', at },
+      { agent: 'Interviewer', text: 'Interview with 3 answers; extracted 5 beliefs, 1 core.', at },
+    ],
+  };
 }
 
 export const pieces = state => {
