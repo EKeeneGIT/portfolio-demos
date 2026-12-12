@@ -1,13 +1,14 @@
 # Portfolio demos — Elan Keene
 
-Five independent interactive demonstrations hosted together on GitHub Pages.
+Six independent interactive demonstrations hosted together on GitHub Pages.
 
-**Live:** [Explore all five demos](https://ekeenegit.github.io/portfolio-demos/). GitHub Pages publishes the `main` branch root. All five demo pages and runtime assets were checked after deployment.
+**Live:** [Explore all six demos](https://ekeenegit.github.io/portfolio-demos/). GitHub Pages publishes the `main` branch root. All demo pages and runtime assets are checked after deployment.
 
 | Demo | Live site |
 | --- | --- |
 | Development Investment Advisor | [Open](https://ekeenegit.github.io/portfolio-demos/dia/) |
 | Marketing Budget Planner | [Open](https://ekeenegit.github.io/portfolio-demos/marketing-budget-planner/) |
+| Opinion OS | [Open](https://ekeenegit.github.io/portfolio-demos/opinion-os/) |
 | Wine CellarIQ | [Open](https://ekeenegit.github.io/portfolio-demos/wine-cellariq/) |
 | Keene Lineage Lab | [Open](https://ekeenegit.github.io/portfolio-demos/keene-lineage-lab/) |
 | Jarvis Mission Control | [Open](https://ekeenegit.github.io/portfolio-demos/jarvis/) |

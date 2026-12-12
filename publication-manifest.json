@@ -7,7 +7,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "4c6fa4c0eab12d055a26dc5a050c54a8c3d8fd49b029fe0ddd218a97483c378a"
+      "sha256": "615757e90cd597415866b22ae78a83ae323049f948766ed600e9e34810082b96"
     },
     {
       "path": "dia/LICENSE",
@@ -39,7 +39,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "7dda62403f220522d832ef261edf40b26196d0c48d7d08490cb50ee00c987849"
+      "sha256": "949082f20de044d10960b3bd8a35ddb9785e0bc7e1e25d27119a8db6c3dc372c"
     },
     {
       "path": "jarvis/index.html",
@@ -92,6 +92,26 @@
     {
       "path": "marketing-budget-planner/style.css",
       "sha256": "ca27ea589cc15e0203e423cca7fd402b9590d99e90e535b492b13ca3c4459f6f"
+    },
+    {
+      "path": "opinion-os/index.html",
+      "sha256": "6c73d34f8ef9f25cd5ed1dbc6f0a689ad6cfb517492106d4739fc43c007188b2"
+    },
+    {
+      "path": "opinion-os/src/app.js",
+      "sha256": "fd3652b371f847ac01d92f4196942e9dce51861aa2f1469ad9ff39a850ed14b5"
+    },
+    {
+      "path": "opinion-os/src/content.js",
+      "sha256": "2d65d9fcdc959c65d4ef281121f4fb8e54275286277b73b254e2b73d43fcb4cf"
+    },
+    {
+      "path": "opinion-os/src/model.js",
+      "sha256": "0e4ba55881aba112f3033bc08093f6d5deb357310d102d01dfef536e711e8fdc"
+    },
+    {
+      "path": "opinion-os/style.css",
+      "sha256": "75af36031a0e35e606b81e01581843a53d88572b95ea591c5617e6ddc5603e3e"
     },
     {
       "path": "portfolio.css",
