@@ -1,5 +1,5 @@
 {
-  "scope": "Approved fictional demo runtime files and the WorldWeaver trailer page only",
+  "scope": "Approved fictional demo runtime files, the WorldWeaver trailer page and its built test version only",
   "files": [
     {
       "path": ".nojekyll",
@@ -7,7 +7,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "6e046cabfddd8bc7e981e29fd345278253f7506ea54cf2cb1ac579d38d816b37"
+      "sha256": "83873d67e961b57acf1f14f49aef3abb9e95c34bce643eafc0190e6bad95819a"
     },
     {
       "path": "dia/LICENSE",
@@ -139,7 +139,7 @@
     },
     {
       "path": "worldweaver/index.html",
-      "sha256": "f16073d309108931c2eacbcdce8767d86df2235dec2e2d32b2af179d999d404c"
+      "sha256": "8be3e1acbf79add3956dd812c2e1181020fd5ea9261256f9c72b1372cdb5441b"
     },
     {
       "path": "worldweaver/poster.jpg",
@@ -148,6 +148,30 @@
     {
       "path": "worldweaver/trailer.mp4",
       "sha256": "998ea9a18ddba3c795fd32ec73884880bf68e0d9da3de1881a9ac2a31d549bf7"
+    },
+    {
+      "path": "worldweaver/play/code.bin",
+      "sha256": "b78b4a640a023e7f0afb2ea18f20600b0ea95a07316a44e54aa60fcbb74ef34f"
+    },
+    {
+      "path": "worldweaver/play/data.bin",
+      "sha256": "cc8ee85dab888a4ea2cb5d76711fb792f3e8ddc64ec5d33c044a3552598bff9a"
+    },
+    {
+      "path": "worldweaver/play/files.json",
+      "sha256": "ea326dde76f2a14de3341acf3aa90e466d52716e616fb0f08d7d8ae0f5d79e0f"
+    },
+    {
+      "path": "worldweaver/play/framework.bin",
+      "sha256": "eb6f28ab0a6144a379b32eee3a5ac02ea7999ab3056c511a1d7529e48e0ced3d"
+    },
+    {
+      "path": "worldweaver/play/index.html",
+      "sha256": "bd094be98547fd4dadfd52fe97279aa70a1adcc5098a6071933dd48849ace599"
+    },
+    {
+      "path": "worldweaver/play/loader.js",
+      "sha256": "b961d8585e943c849bb9fe7b779c535dfcad5cb2b5e8d9d31cc14edea5c55560"
     }
   ]
 }
