@@ -2,19 +2,19 @@
  {
   "part": "data",
   "type": "application/octet-stream",
-  "bytes": 14161638,
-  "file": "data.bin?v=a42295859e"
+  "bytes": 14161640,
+  "file": "data.bin?v=e89a9269a2"
  },
  {
   "part": "framework",
   "type": "text/javascript",
-  "bytes": 79310,
-  "file": "framework.bin?v=80ded0919f"
+  "bytes": 79405,
+  "file": "framework.bin?v=64344aff11"
  },
  {
   "part": "code",
   "type": "application/wasm",
-  "bytes": 7923316,
-  "file": "code.bin?v=62468f3b53"
+  "bytes": 7923610,
+  "file": "code.bin?v=7141c59437"
  }
 ]

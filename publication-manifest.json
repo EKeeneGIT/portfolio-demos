@@ -151,27 +151,27 @@
     },
     {
       "path": "worldweaver/play/code.bin",
-      "sha256": "62468f3b53ed0735e76361931453d98b22d8fc6896dc6e2d0af05bba71e2732b"
+      "sha256": "7141c59437a75ecd0c800bd20cb35fbc29a60653c96e84eae38a205b0247b376"
     },
     {
       "path": "worldweaver/play/data.bin",
-      "sha256": "a42295859eda594cd7798aa5e6cc4b5bce0aacee6734a2ee9aa4ffed837994b4"
+      "sha256": "e89a9269a209eedf5d66bd7818a2d9684d1c954c3da98d489bbc2fecdc270594"
     },
     {
       "path": "worldweaver/play/files.json",
-      "sha256": "c3096f7e3c6a5f99ca699cb11820f0ac00a8297d950d0c3290efe8d0d8e796cc"
+      "sha256": "66d8570a23841a6331272b352735c26979ab98235fa7ff9cd056c2e741cc754d"
     },
     {
       "path": "worldweaver/play/framework.bin",
-      "sha256": "80ded0919f97f14ef780b8ea6753675dc0905c384d5f099488dad54dfdafe057"
+      "sha256": "64344aff1128c0f2d9cc25139055edeb90801fda7f7b47bae5bc6081ceb58e53"
     },
     {
       "path": "worldweaver/play/index.html",
-      "sha256": "e0b1d616e3eec3a096571b4931a946dc6c9c72ec9be623ff0a920b2e929a5fb7"
+      "sha256": "e7fa93f2284f2b0d9bb60521f2f861b6f0d992ad203b234166cda694d95b788a"
     },
     {
       "path": "worldweaver/play/loader.js",
-      "sha256": "42e03f211aca5909829b8762d8dff3285eeff4f986af26de6957bf0786957559"
+      "sha256": "937ae10437a0874ed8fc3756dba96605b003e2d20d19f26566875e7abfbdfc2a"
     }
   ]
 }
