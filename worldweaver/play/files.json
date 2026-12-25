@@ -2,8 +2,8 @@
  {
   "part": "data",
   "type": "application/octet-stream",
-  "bytes": 14161492,
-  "file": "data.bin?v=cc8ee85dab"
+  "bytes": 14161638,
+  "file": "data.bin?v=a42295859e"
  },
  {
   "part": "framework",
@@ -14,7 +14,7 @@
  {
   "part": "code",
   "type": "application/wasm",
-  "bytes": 7923350,
-  "file": "code.bin?v=b78b4a640a"
+  "bytes": 7923316,
+  "file": "code.bin?v=62468f3b53"
  }
 ]

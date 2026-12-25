@@ -151,15 +151,15 @@
     },
     {
       "path": "worldweaver/play/code.bin",
-      "sha256": "b78b4a640a023e7f0afb2ea18f20600b0ea95a07316a44e54aa60fcbb74ef34f"
+      "sha256": "62468f3b53ed0735e76361931453d98b22d8fc6896dc6e2d0af05bba71e2732b"
     },
     {
       "path": "worldweaver/play/data.bin",
-      "sha256": "cc8ee85dab888a4ea2cb5d76711fb792f3e8ddc64ec5d33c044a3552598bff9a"
+      "sha256": "a42295859eda594cd7798aa5e6cc4b5bce0aacee6734a2ee9aa4ffed837994b4"
     },
     {
       "path": "worldweaver/play/files.json",
-      "sha256": "ea326dde76f2a14de3341acf3aa90e466d52716e616fb0f08d7d8ae0f5d79e0f"
+      "sha256": "1d3e1a9f9a7d4e093f16e206342f91a3dbb008a9b03a777e994bf5c1767795e5"
     },
     {
       "path": "worldweaver/play/framework.bin",
@@ -167,11 +167,11 @@
     },
     {
       "path": "worldweaver/play/index.html",
-      "sha256": "bd094be98547fd4dadfd52fe97279aa70a1adcc5098a6071933dd48849ace599"
+      "sha256": "e0b1d616e3eec3a096571b4931a946dc6c9c72ec9be623ff0a920b2e929a5fb7"
     },
     {
       "path": "worldweaver/play/loader.js",
-      "sha256": "b961d8585e943c849bb9fe7b779c535dfcad5cb2b5e8d9d31cc14edea5c55560"
+      "sha256": "42e03f211aca5909829b8762d8dff3285eeff4f986af26de6957bf0786957559"
     }
   ]
 }

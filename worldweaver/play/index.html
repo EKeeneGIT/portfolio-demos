@@ -67,7 +67,7 @@ input,textarea{background:#f4eddb;color:#17363a}
   }
   async function copy() {
     let ok = false; try { await navigator.clipboard.writeText(message); ok = true; } catch { /* shown for copying by hand instead */ }
-    if (ok) { tell.textContent = 'Copied. Paste it to your friend. It has the history and the world code in it.'; return; }
+    if (ok) { tell.textContent = 'Copied. Paste it to your friend. It has the history and the code in it.'; return; }
     tell.textContent = 'Here is the message. Press and hold it to copy.';
     if (!box.querySelector('textarea')) { const t = make('textarea', { value: message, readOnly: true, rows: 8 }); tell.after(t); t.select(); }
   }
@@ -80,7 +80,7 @@ input,textarea{background:#f4eddb;color:#17363a}
       title = name; card = null;
       tell = make('p', { role: 'status' });
       if (kind === 'code') {
-        const words = make('textarea', { id: 'code', rows: 5, placeholder: 'Paste the message or type the world code' }); words.setAttribute('aria-label', 'World code');
+        const words = make('textarea', { id: 'code', rows: 5, placeholder: 'Paste the message or type the code' }); words.setAttribute('aria-label', 'Code from the postcard');
         box.replaceChildren(top('Open a postcard'), make('p', { textContent: 'Did someone send you a world? Paste their whole message here, or type the code from the picture.' }), words, tell, make('button', { textContent: 'Open this world', className: 'go', onclick() { act('code', words.value); } }));
       } else {
         shot = make('img', { id: 'shot', alt: 'Postcard of ' + title });
@@ -143,7 +143,7 @@ input,textarea{background:#f4eddb;color:#17363a}
     $('wait').classList.add('gone'); canvas.focus();
     setTimeout(() => Object.values(urls).forEach(URL.revokeObjectURL), 5000);
   }
-  const loader = () => new Promise((done, fail) => { const s = document.createElement('script'); s.src = 'loader.js?v=b961d8585e'; s.onload = () => done(window.createUnityInstance); s.onerror = () => fail(new Error('loader')); document.head.append(s); });
+  const loader = () => new Promise((done, fail) => { const s = document.createElement('script'); s.src = 'loader.js?v=42e03f211a'; s.onload = () => done(window.createUnityInstance); s.onerror = () => fail(new Error('loader')); document.head.append(s); });
 
   if (!('DecompressionStream' in window) || !document.createElement('canvas').getContext('webgl2')) stop('This browser is too old for the game. An up-to-date Safari or Chrome will work.');
   else begin().catch(e => { console.error(e); stop('The game could not start. Closing this page and opening it again often helps.'); });
