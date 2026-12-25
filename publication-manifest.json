@@ -159,11 +159,11 @@
     },
     {
       "path": "worldweaver/play/files.json",
-      "sha256": "1d3e1a9f9a7d4e093f16e206342f91a3dbb008a9b03a777e994bf5c1767795e5"
+      "sha256": "c3096f7e3c6a5f99ca699cb11820f0ac00a8297d950d0c3290efe8d0d8e796cc"
     },
     {
       "path": "worldweaver/play/framework.bin",
-      "sha256": "eb6f28ab0a6144a379b32eee3a5ac02ea7999ab3056c511a1d7529e48e0ced3d"
+      "sha256": "80ded0919f97f14ef780b8ea6753675dc0905c384d5f099488dad54dfdafe057"
     },
     {
       "path": "worldweaver/play/index.html",
