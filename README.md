@@ -13,6 +13,8 @@ Six independent interactive demonstrations hosted together on GitHub Pages.
 | Keene Lineage Lab | [Open](https://ekeenegit.github.io/portfolio-demos/keene-lineage-lab/) |
 | Jarvis Mission Control | [Open](https://ekeenegit.github.io/portfolio-demos/jarvis/) |
 
+The site also hosts the trailer for WorldWeaver: Dreambound, a game prototype: [Watch](https://ekeenegit.github.io/portfolio-demos/worldweaver/). It is a video page, not an interactive demo.
+
 [Demo homepage](https://ekeenegit.github.io/portfolio-demos/) · [Portfolio and case studies](https://github.com/EKeeneGIT)
 
 ## Boundaries

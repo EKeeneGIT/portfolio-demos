@@ -1,5 +1,5 @@
 {
-  "scope": "Approved fictional demo runtime files only",
+  "scope": "Approved fictional demo runtime files and the WorldWeaver trailer page only",
   "files": [
     {
       "path": ".nojekyll",
@@ -7,7 +7,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "615757e90cd597415866b22ae78a83ae323049f948766ed600e9e34810082b96"
+      "sha256": "6e046cabfddd8bc7e981e29fd345278253f7506ea54cf2cb1ac579d38d816b37"
     },
     {
       "path": "dia/LICENSE",
@@ -136,6 +136,18 @@
     {
       "path": "wine-cellariq/style.css",
       "sha256": "01e13966a7ae8a0978164161efce671e4f0aeb53d4764dbd3f276b162d667893"
+    },
+    {
+      "path": "worldweaver/index.html",
+      "sha256": "f16073d309108931c2eacbcdce8767d86df2235dec2e2d32b2af179d999d404c"
+    },
+    {
+      "path": "worldweaver/poster.jpg",
+      "sha256": "50a09e0cd0658bdcdb3bc72ae6b76a8ec02f58e55906f9a7885165c6a4e2c62c"
+    },
+    {
+      "path": "worldweaver/trailer.mp4",
+      "sha256": "998ea9a18ddba3c795fd32ec73884880bf68e0d9da3de1881a9ac2a31d549bf7"
     }
   ]
 }
